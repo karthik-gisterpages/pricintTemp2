@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Tailwind</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-900">
+  
+    <section class="h-[100vh]">
+
+        <nav class="flex items-center bg-gray-900 py-6">
+    <div class="container mx-auto flex items-center w-full">
+      <a href="#" class="font-bold text-xl text-white">Logo</a>
+      <div class="flex-grow">
+        <ul class="flex space-x-8 justify-end">
+          <li><a href="#" class="text-white hover:text-blue-400">Home</a></li>
+          <li><a href="#" class="text-white hover:text-blue-400">About</a></li>
+          <li><a href="#" class="text-white hover:text-blue-400">Blog</a></li>
+          <li><a href="#" class="text-white hover:text-blue-400">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container mx-auto relative py-12">
+    <div class="flex flex-col-reverse md:flex-row items-center">
+      <div class="md:w-1/2 w-full relative z-10">
+        <h1 class="text-5xl md:text-6xl font-bold leading-tight text-white mb-6">Best online<br>platform for<br>education.</h1>
+        <div class="flex items-center mb-8 gap-4">
+          <a href="#" class="bg-blue-600 text-white font-semibold rounded-full px-6 py-3">Get started</a>
+        </div>
+        <div class="flex gap-10 pt-2">
+          <div class="text-blue-600 font-bold text-2xl">260+<div class="text-sm text-white">Tutors</div></div>
+          <div class="text-blue-600 font-bold text-2xl">5340+<div class="text-sm text-white">Students</div></div>
+          <div class="text-blue-600 font-bold text-2xl">280+<div class="text-sm text-white">Courses</div></div>
+        </div>
+      </div>
+      <div class="md:w-1/2 w-full flex justify-center mb-12 md:mb-0">
+        <img src="undraw_building-a-website_1wrp (1).svg" alt="Student" class="h-[470px]" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="min-h-[400px] flex items-center justify-center bg-gray-100">
+  <div class="w-full flex flex-col items-center text-center py-16">
+    <h1 class="text-gray-900 font-bold mb-3 text-3xl md:text-4xl">Get started today</h1>
+    <p class="text-gray-900 mb-6 max-w-md text-base md:text-lg">
+      It's time to take control of your books. Buy our software so you can feel like you're doing something productive.
+    </p>
+    <div>
+      <button class="bg-blue-600 text-white rounded-full px-5 py-2 font-semibold shadow">Get 6 months free</button>
+    </div>
+  </div>
+</section>
+
+
+<section>
+  <div class="bg-white relative overflow-hidden" style="height:300px;">
+    <div
+      class="absolute left-0 top-1/2 w-full font-bold whitespace-nowrap pointer-events-none select-none"
+      style="font-size:10vw; opacity:0.12; transform:translateY(-50%); animation:bgScroll 18s linear infinite;"
+    >
+      online learning wherever and whenever.&nbsp;&nbsp;online learning wherever and whenever.&nbsp;&nbsp;online learning wherever and whenever.
+    </div>
+    <div
+      class="relative text-center"
+      style="z-index:2; color:#313b3d; font-weight:600; font-size:8vh; top:130px;"
+    >
+      Online learning wherever and whenever.
+    </div>
+  </div>
+</section>
+
+
+
+<section class="bg-gray-100 py-8">
+  <div class="container mx-auto">
+    
+    <h1 class="text-5xl font-bold text-gray-900 mb-3">Popular courses</h1>
+    <div class="flex gap-8 mt-4 ml-1 text-lg text-gray-500 mb-6">
+      <a href="#">All</a>
+      <a href="#">Development</a>
+      <a href="#">Business</a>
+      <a href="#">Design</a>
+      <a href="#">Marketing</a>
+    </div>
+    
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      
+      <div class="bg-white rounded-xl shadow p-0 pb-4 flex flex-col relative">
+        <img src="undraw_designer_efwz.svg" alt="Course Design" class="rounded-t-xl w-full h-[300px] object-contain bg-white p-6">
+        <span class="absolute top-5 right-6 bg-gray-700 text-white px-4 py-2 rounded-full text-base font-semibold shadow">$55</span>
+        <div class="pt-6 px-6">
+          <div class="mb-2 text-gray-400 text-sm flex gap-2">
+            <span class="font-semibold text-gray-700">DESIGN</span>
+            <span>&bull;</span>
+            <span>Matthew taylor</span>
+          </div>
+          <div class="font-semibold text-lg text-gray-700 mb-2">Business accounting and taxation fundamental</div>
+          <div class="flex justify-end text-gray-400 mt-6 text-sm">
+            <span>👥 18 Students</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="bg-white rounded-xl shadow p-0 pb-4 flex flex-col relative">
+        <img src="undraw_finance_m6vw.svg" alt="Course Finance" class="rounded-t-xl w-full h-[300px] object-contain bg-white p-6">
+        <span class="absolute top-5 right-6 bg-gray-700 text-white px-4 py-2 rounded-full text-base font-semibold shadow">$65</span>
+        <div class="pt-6 px-6">
+          <div class="mb-2 text-gray-400 text-sm flex gap-2">
+            <span class="font-semibold text-gray-700">FINANCE</span>
+            <span>&bull;</span>
+            <span>Leonel mooney</span>
+          </div>
+          <div class="font-semibold text-lg text-gray-700 mb-2">Finance fundamentals of management and planning</div>
+          <div class="flex justify-end text-gray-400 mt-6 text-sm">
+            <span>👥 30 Students</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="bg-white rounded-xl shadow p-0 pb-4 flex flex-col relative">
+        <img src="undraw_business-decisions_3x2a.svg" alt="Course Business" class="rounded-t-xl w-full h-[300px] object-contain bg-white p-6">
+        <span class="absolute top-5 right-6 bg-gray-700 text-white px-4 py-2 rounded-full text-base font-semibold shadow">$80</span>
+        <div class="pt-6 px-6">
+          <div class="mb-2 text-gray-400 text-sm flex gap-2">
+            <span class="font-semibold text-gray-700">DESIGN</span>
+            <span>&bull;</span>
+            <span>Herman miller</span>
+          </div>
+          <div class="font-semibold text-lg text-gray-700 mb-2">Introduction to application design and development</div>
+          <div class="flex justify-end text-gray-400 mt-6 text-sm">
+            <span>👥 55 Students</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bg-gray-100 py-8">   
+   <div class="container mx-auto">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      
+      <div class="bg-white rounded-xl shadow p-0 pb-4 flex flex-col relative">
+        <img src="undraw_designer_efwz.svg" alt="Course Design" class="rounded-t-xl w-full h-[300px] object-contain bg-white p-6">
+        <span class="absolute top-5 right-6 bg-gray-700 text-white px-4 py-2 rounded-full text-base font-semibold shadow">$55</span>
+        <div class="pt-6 px-6">
+          <div class="mb-2 text-gray-400 text-sm flex gap-2">
+            <span class="font-semibold text-gray-700">DESIGN</span>
+            <span>&bull;</span>
+            <span>Matthew taylor</span>
+          </div>
+          <div class="font-semibold text-lg text-gray-700 mb-2">Business accounting and taxation fundamental</div>
+          <div class="flex justify-end text-gray-400 mt-6 text-sm">
+            <span>👥 18 Students</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="bg-white rounded-xl shadow p-0 pb-4 flex flex-col relative">
+        <img src="undraw_finance_m6vw.svg" alt="Course Finance" class="rounded-t-xl w-full h-[300px] object-contain bg-white p-6">
+        <span class="absolute top-5 right-6 bg-gray-700 text-white px-4 py-2 rounded-full text-base font-semibold shadow">$65</span>
+        <div class="pt-6 px-6">
+          <div class="mb-2 text-gray-400 text-sm flex gap-2">
+            <span class="font-semibold text-gray-700">FINANCE</span>
+            <span>&bull;</span>
+            <span>Leonel mooney</span>
+          </div>
+          <div class="font-semibold text-lg text-gray-700 mb-2">Finance fundamentals of management and planning</div>
+          <div class="flex justify-end text-gray-400 mt-6 text-sm">
+            <span>👥 30 Students</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="bg-white rounded-xl shadow p-0 pb-4 flex flex-col relative">
+        <img src="undraw_business-decisions_3x2a.svg" alt="Course Business" class="rounded-t-xl w-full h-[300px] object-contain bg-white p-6">
+        <span class="absolute top-5 right-6 bg-gray-700 text-white px-4 py-2 rounded-full text-base font-semibold shadow">$80</span>
+        <div class="pt-6 px-6">
+          <div class="mb-2 text-gray-400 text-sm flex gap-2">
+            <span class="font-semibold text-gray-700">DESIGN</span>
+            <span>&bull;</span>
+            <span>Herman miller</span>
+          </div>
+          <div class="font-semibold text-lg text-gray-700 mb-2">Introduction to application design and development</div>
+          <div class="flex justify-end text-gray-400 mt-6 text-sm">
+            <span>👥 55 Students</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<style>
+@keyframes bgScroll {
+  0% { transform: translateX(-30%) translateY(-50%);}
+  100% { transform: translateX(-70%) translateY(-50%);}
+}
+</style>
+
+
+  </body>
+</html>
